@@ -31,7 +31,7 @@ function App() {
           </div>
           <img src={alternateLight ? logo1 : logo5} className="App-logo" alt="Ilustração de Pokédex" />
           <p className="landing-copy">Seu terminal para descobrir espécies, formas e atributos Pokémon.</p>
-          <div className="landing-account">{user ? <><Link to="/perfil">{user.name}</Link><button type="button" onClick={logout}>Sair</button></> : <><Link to="/login">Entrar</Link><Link to="/cadastro">Criar conta</Link></>}</div>
+          <div className="landing-account">{user ? <><Link to="/perfil">{user.name}</Link><Link to="/quizzes">Criar quiz</Link><button type="button" onClick={logout}>Sair</button></> : <><Link to="/login">Entrar</Link><Link to="/cadastro">Criar conta</Link></>}</div>
         </div>
 
         <Link className="App-link" to="/Pokemons">
